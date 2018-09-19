@@ -5,3 +5,4 @@
 - [ ] CSRF Token mechanism
 - [ ] CORS mechanism
 - [ ] Create database mocking to test the model
+- [ ] Logger for API call
